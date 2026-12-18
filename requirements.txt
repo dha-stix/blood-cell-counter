@@ -1,0 +1,7 @@
+# Exact versions used to produce the results (Python 3.12, macOS / Apple M1)
+numpy==2.5.5
+scipy==1.18.1
+scikit-image==0.26.0
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2

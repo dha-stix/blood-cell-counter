@@ -1,0 +1,4 @@
+cell_type,annotated,detected,recall,precision,mean_abs_count_error,exact_count_rate
+WBC,71,81,1.0,0.877,0.139,0.875
+RBC,805,1188,0.827,0.574,6.264,0.028
+Platelets,69,90,0.551,0.422,0.847,0.486
